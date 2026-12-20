@@ -10,7 +10,8 @@
     restart: unless-stopped
 
   odoo:
-    image: odoo:19.0
+    build: .
+    image: erp-odoo:19.0
     depends_on:
       - db
     ports:
@@ -21,6 +22,7 @@
       PASSWORD: odoo
     volumes:
       - ./custom_addons:/mnt/extra-addons
+      - ./third_party/queue:/mnt/oca-queue
       - ./config/odoo.conf:/etc/odoo/odoo.conf
       - odoo-data:/var/lib/odoo
     restart: unless-stopped
