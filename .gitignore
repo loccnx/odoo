@@ -54,3 +54,20 @@ package.json
 
 config/odoo.conf
 .env
+
+# --- ERP Discuss Student: khong commit bi mat / du lieu / model nang ---
+.env
+config/odoo.conf
+*.pem
+*.key
+/datasets/
+/data_private/
+*.dump
+*.sql.gz
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.onnx
+/third_party/
